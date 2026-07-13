@@ -3,7 +3,6 @@ import Home from "./pages/Home";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Lca from "./pages/Lca";
 
-import WhitePaper from "./pages/WhitePaper";
 import Contact from "./pages/Contact";
 import ErrorPage from "./pages/ErrorPage";
 import About from "./pages/About";
@@ -73,10 +72,6 @@ const router = createBrowserRouter([
       {
         path: "finance",
         element: <Finance />,
-      },
-      {
-        path: "whitepaper",
-        element: <WhitePaper />,
       },
       {
         path: "about",

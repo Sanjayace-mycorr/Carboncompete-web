@@ -20,11 +20,6 @@ const Footer = () => {
       name: "Product",
     },
     {
-      id: 3,
-      link: "/whitepaper",
-      name: "White paper",
-    },
-    {
       id: 4,
       link: "/about",
       name: "About Us",

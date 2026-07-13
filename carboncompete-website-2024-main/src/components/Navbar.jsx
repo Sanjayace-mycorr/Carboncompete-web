@@ -45,7 +45,6 @@ export const Navbar = () => {
 
   const mobileNavItems = [
     { id: 0, link: "/", name: "Home" },
-    { id: 2, link: "/whitepaper", name: "White paper" },
     { id: 3, link: "/about", name: "About Us" },
     { id: 4, link: "/contact", name: "Contact" },
     // { id: 5, link: "/pricing", name: "Pricing" },
@@ -55,7 +54,6 @@ export const Navbar = () => {
   ];
 
   const resourceDropDownItems = [
-    { id: 0, link: "/whitepaper", name: "Whitepaper" },
     { id: 1, link: "/contact", name: "Contact Us" },
   ];
 
@@ -118,9 +116,8 @@ export const Navbar = () => {
   return (
     <div
       style={{ zIndex: "100" }}
-      className={`fixed w-full top-0 ${
-        scroll ? "bg-transparent" : "bg-transparent"
-      }`}
+      className={`fixed w-full top-0 ${scroll ? "bg-transparent" : "bg-transparent"
+        }`}
       ref={dropdownRef}
     >
       <div className="relative flex items-center justify-between py-4 px-8">
@@ -149,9 +146,8 @@ export const Navbar = () => {
                     className={`${textColorClass} flex flex-row gap-1 items-center text-lg font-medium cursor-pointer`}
                   >
                     <p
-                      className={`cursor-pointer ${
-                        active === item.link ? "text-[#FFA200] underline" : ""
-                      }`}
+                      className={`cursor-pointer ${active === item.link ? "text-[#FFA200] underline" : ""
+                        }`}
                     >
                       {item.name}
                     </p>
@@ -178,9 +174,8 @@ export const Navbar = () => {
                               offset={-70}
                               duration={500}
                               onClick={() => handleNavClick(dropdownItem.link)}
-                              className={`block cursor-pointer hover:text-primary ${
-                                active === dropdownItem.link ? " underline" : ""
-                              }`}
+                              className={`block cursor-pointer hover:text-primary ${active === dropdownItem.link ? " underline" : ""
+                                }`}
                             >
                               {dropdownItem.name}
                             </Link>
@@ -200,9 +195,8 @@ export const Navbar = () => {
                     className={`${textColorClass} flex flex-row gap-1 items-center text-lg font-medium cursor-pointer`}
                   >
                     <p
-                      className={`cursor-pointer ${
-                        active === item.link ? " underline" : ""
-                      }`}
+                      className={`cursor-pointer ${active === item.link ? " underline" : ""
+                        }`}
                     >
                       {item.name}
                     </p>
@@ -229,9 +223,8 @@ export const Navbar = () => {
                               offset={-70}
                               duration={500}
                               onClick={() => handleNavClick(dropdownItem.link)}
-                              className={`block ${textColorClass} cursor-pointer hover:text-primary ${
-                                active === dropdownItem.link ? " underline" : ""
-                              }`}
+                              className={`block ${textColorClass} cursor-pointer hover:text-primary ${active === dropdownItem.link ? " underline" : ""
+                                }`}
                             >
                               {dropdownItem.name}
                             </Link>
@@ -314,9 +307,8 @@ export const Navbar = () => {
                         className="flex flex-row gap-1 items-center text-lg font-medium text-white cursor-pointer"
                       >
                         <p
-                          className={`cursor-pointer ${
-                            active === item.link ? " underline" : ""
-                          }`}
+                          className={`cursor-pointer ${active === item.link ? " underline" : ""
+                            }`}
                         >
                           {item.name}
                         </p>
@@ -345,11 +337,10 @@ export const Navbar = () => {
                                   onClick={() =>
                                     handleNavClick(dropdownItem.link)
                                   }
-                                  className={`block text-white cursor-pointer hover:text-primary ${
-                                    active === dropdownItem.link
-                                      ? " underline"
-                                      : ""
-                                  }`}
+                                  className={`block text-white cursor-pointer hover:text-primary ${active === dropdownItem.link
+                                    ? " underline"
+                                    : ""
+                                    }`}
                                 >
                                   {dropdownItem.name}
                                 </Link>
@@ -369,9 +360,8 @@ export const Navbar = () => {
                         className="flex flex-row gap-1 items-center text-lg font-medium text-white cursor-pointer"
                       >
                         <p
-                          className={`cursor-pointer ${
-                            active === item.link ? " underline" : ""
-                          }`}
+                          className={`cursor-pointer ${active === item.link ? " underline" : ""
+                            }`}
                         >
                           {item.name}
                         </p>
@@ -400,11 +390,10 @@ export const Navbar = () => {
                                   onClick={() =>
                                     handleNavClick(dropdownItem.link)
                                   }
-                                  className={`block ${textColorClass} cursor-pointer hover:text-primary ${
-                                    active === dropdownItem.link
-                                      ? " underline"
-                                      : ""
-                                  }`}
+                                  className={`block ${textColorClass} cursor-pointer hover:text-primary ${active === dropdownItem.link
+                                    ? " underline"
+                                    : ""
+                                    }`}
                                 >
                                   {dropdownItem.name}
                                 </Link>
@@ -422,11 +411,10 @@ export const Navbar = () => {
                       offset={-70}
                       duration={500}
                       onClick={() => handleNavClick(item.link)}
-                      className={`text-lg font-medium ${
-                        active === item.link
-                          ? " underline"
-                          : `${textColorClass}`
-                      } cursor-pointer hover:text-primary`}
+                      className={`text-lg font-medium ${active === item.link
+                        ? " underline"
+                        : `${textColorClass}`
+                        } cursor-pointer hover:text-primary`}
                     >
                       {item.name}
                     </Link>
