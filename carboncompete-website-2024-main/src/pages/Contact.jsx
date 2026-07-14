@@ -125,7 +125,7 @@ const Contact = () => {
         <p className=" text-base md:text-lg">We always want to hear from you! <br /> Let us know if there is anything that we can help you with. </p>
       </div>
       <div className=' text-center'>
-        {/* <p className=" text-base md:text-lg">For further questions, including partnership opportunities, please email <span>info@carboncompete.com</span> or contact using our contact form.</p> */}
+        {/* <p className=" text-base md:text-lg">For further questions, including partnership opportunities, please email <span>info@climatequant.com</span> or contact using our contact form.</p> */}
         <Form formDetailsProps={formDetails} validationSchema={validationSchema} initialValues={formData} handleSubmit={handleSubmit} resetData={resetData} status={status}/>
     </div>
     </div>

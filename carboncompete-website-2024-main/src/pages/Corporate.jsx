@@ -18,7 +18,7 @@ const Corporate = () => {
         <p className="text-gray-600 mb-4">Follow us for updates:</p>
         <div className="flex justify-center space-x-4">
           <a
-            href="https://www.linkedin.com/company/carboncompete/"
+            href="https://www.linkedin.com/company/climatequant/"
             rel="noreferrer"
             target="_blank"
             className="text-gray-700 transition hover:text-gray-700/75"
@@ -35,7 +35,7 @@ const Corporate = () => {
           </a>
         </div>
         <p className="text-gray-600 mt-4">
-          Copyright 2024 CarbonCompete. All right reserved.
+          Copyright 2024 ClimateQuant. All rights reserved.
         </p>
       </div>
     </div>

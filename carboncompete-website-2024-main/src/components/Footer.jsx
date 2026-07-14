@@ -69,7 +69,7 @@ const Footer = () => {
               </div>
             </div>
             <p className="mx-auto text-center md:text-start leading-relaxed text-gray-500">
-              CarbonCompete brings innovative and critical changes in the
+              ClimateQuant brings innovative and critical changes in the
               product supply chain to support sustainability, enabling
               industries to drive competition and return on investment while
               reducing carbon emissions.
@@ -101,7 +101,7 @@ const Footer = () => {
 
                 <li>
                   <a
-                    href="https://x.com/carboncompete?t=QE8iMpEZ2HIviH4Sxo34tw&s=09"
+                    href="https://x.com/climatequant"
                     rel="noreferrer"
                     target="_blank"
                     className="text-gray-700 transition hover:text-gray-700/75"
@@ -120,7 +120,7 @@ const Footer = () => {
 
                 <li>
                   <a
-                    href="https://www.linkedin.com/company/carboncompete/"
+                    href="https://www.linkedin.com/company/climatequant/"
                     rel="noreferrer"
                     target="_blank"
                     className="text-gray-700 transition hover:text-gray-700/75"
@@ -138,7 +138,7 @@ const Footer = () => {
                 </li>
               </ul>
               <p className="text-xs text-start text-gray-400">
-                Copyright 2024 CarbonCompete. All right reserved.
+                Copyright 2024 ClimateQuant. All rights reserved.
               </p>
             </div>
           </div>
@@ -171,7 +171,7 @@ const Footer = () => {
               <div className=" flex items-start gap-2">
                 <img src="/icons/location.svg" className="object-fit h-6 " />
                 <p>
-                  CarbonCompete SAS, <br />
+                  ClimateQuant SAS, <br />
                   43 rue Monge 75005 - Paris
                 </p>
               </div>
@@ -187,18 +187,18 @@ const Footer = () => {
               </div>
               <div className=" flex items-center gap-3">
                 <img src="/icons/mail.svg" className="object-fit h-5 " />
-                <p>info@carboncompete.com</p>
+                <p>info@climatequant.com</p>
               </div>
             </div>
             {/* <div className=' h-0.5 w-7/12 bg-gray-400 mx-auto'></div>
                         <div className='flex flex-col justify-start gap-2 leading-relaxed text-gray-500'>
                             <div className=' flex items-start gap-2'>
                                 <img src="/icons/location.svg" className='object-fit h-6' />
-                                <p>CarbonCompete SAS, 43 rue Monge 75005 Paris, Europe.</p>
+                                <p>ClimateQuant SAS, 43 rue Monge 75005 Paris, Europe.</p>
                             </div>
                             <div className=' flex items-center gap-3'>
                                 <img src="/icons/mail.svg" className='object-fit h-5' />
-                                <p>info@carboncompete.com</p>
+                                <p>info@climatequant.com</p>
                             </div>
                         </div> */}
           </div>
@@ -230,7 +230,7 @@ const Footer = () => {
 
               <li>
                 <a
-                  href="https://x.com/carboncompete?t=QE8iMpEZ2HIviH4Sxo34tw&s=09"
+                  href="https://x.com/climatequant"
                   rel="noreferrer"
                   target="_blank"
                   className="text-gray-700 transition hover:text-gray-700/75"
@@ -249,7 +249,7 @@ const Footer = () => {
 
               <li>
                 <a
-                  href="https://www.linkedin.com/company/carboncompete/"
+                  href="https://www.linkedin.com/company/climatequant/"
                   rel="noreferrer"
                   target="_blank"
                   className="text-gray-700 transition hover:text-gray-700/75"
@@ -267,7 +267,7 @@ const Footer = () => {
               </li>
             </ul>
             <p className="text-xs text-center text-gray-400">
-              Copyright 2024 CarbonCompete. All right reserved.
+              Copyright 2024 ClimateQuant. All rights reserved.
             </p>
           </div>
         </div>
@@ -300,7 +300,7 @@ const Footer = () => {
                     </div>
                 </div>
                 <p className="mx-auto lg:w-10/12 text-center leading-relaxed text-gray-500">
-                    CarbonCompete brings innovative and critical
+                    ClimateQuant brings innovative and critical
                     changes in the product supply chain to support sustainability,
                     enabling industries to drive competition and
                     return on investment
@@ -342,7 +342,7 @@ const Footer = () => {
 
                     <li>
                         <a
-                            href="https://x.com/carboncompete?t=QE8iMpEZ2HIviH4Sxo34tw&s=09"
+                            href="https://x.com/climatequant"
                             rel="noreferrer"
                             target="_blank"
                             className="text-gray-700 transition hover:text-gray-700/75"
@@ -358,7 +358,7 @@ const Footer = () => {
 
                     <li>
                         <a
-                            href="https://www.linkedin.com/company/carboncompete/"
+                            href="https://www.linkedin.com/company/climatequant/"
                             rel="noreferrer"
                             target="_blank"
                             className="text-gray-700 transition hover:text-gray-700/75"
@@ -370,7 +370,7 @@ const Footer = () => {
                         </a>
                     </li>
                 </ul>
-                <p className='mx-auto text-xs text-center text-gray-400'>Copyright 2024 CarbonCompete. All right reserved.</p>
+                <p className='mx-auto text-xs text-center text-gray-400'>Copyright 2024 ClimateQuant. All rights reserved.</p>
             </div> */}
     </footer>
   );

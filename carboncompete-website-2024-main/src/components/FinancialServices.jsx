@@ -19,7 +19,7 @@ export default function FinancialServices() {
       </div>
       <div>
         <p className="text-xl font-semibold text-black">
-        CarbonCompete for Financial Services Overview
+        ClimateQuant for Financial Services Overview
         </p>
        
       </div>

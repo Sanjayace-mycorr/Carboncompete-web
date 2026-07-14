@@ -60,12 +60,12 @@ export const Signup = () => {
     >
       <div className="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
         <div className="flex items-center mb-4 gap-5">
-          <img className="w-10 h-15" src="/images/cc-small-logo-main.png" alt="cc_logo" />
-          <p className='font-semibold'>Carbon <br /> Compete</p>
+          <img className="w-10 h-15" src="/images/cc-small-logo-main.png" alt="cq_logo" />
+          <p className='font-semibold'>Climate <br /> Quant</p>
         </div>
         <div className="text-lg mb-4">
           Sign up <br />
-          to get started with Carbon Compete
+          to get started with Climate Quant
         </div>
         <form onSubmit={formik.handleSubmit} className="space-y-4">
           <div>

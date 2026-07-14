@@ -16,7 +16,7 @@ const About = () => {
              </h1>
 
 
-            <p>CarbonCompete brings innovative and critical changes in the product supply chain to support sustainability, enabling industries to drive competition and return on investment while reducing carbon emissions.</p>
+            <p>ClimateQuant brings innovative and critical changes in the product supply chain to support sustainability, enabling industries to drive competition and return on investment while reducing carbon emissions.</p>
           </div>
         </div>
         <div className="col-span-6 lg:col-span-3 flex justify-center items-center">

@@ -98,7 +98,7 @@ const OurTeam = () => {
                             </div>
                             <div>
                                 <h4 className="text-primary text-[16px] font-[400]">Mail us</h4>
-                                <h5 className=" text-[16px] font-[300]">info@carboncompete.com</h5>
+                                <h5 className=" text-[16px] font-[300]">info@climatequant.com</h5>
                             </div>
                         </div>
                     </div>

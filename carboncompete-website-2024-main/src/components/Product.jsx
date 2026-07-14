@@ -61,7 +61,7 @@ const Product = () => {
         <Element name="targetElement" id="product-container" className='grid grid-cols-1 items-center gap-3 md:grid-cols-2 md:gap-10'>
             <div className='flex flex-col space-y-10'>
                 <h3 className='text-xl font-semibold md:text-2xl md:font-semibold'>Our Product</h3>
-                {/* <p>CarbonCompete is an innovative SaaS platform, addressing carbon emissions across supply chains at a product-level. Equipped with dynamic features</p> */}
+                {/* <p>ClimateQuant is an innovative SaaS platform, addressing carbon emissions across supply chains at a product-level. Equipped with dynamic features</p> */}
                 <ul
                     className='flex flex-col flex-wrap  gap-4'
                     // variants={containerVariants}

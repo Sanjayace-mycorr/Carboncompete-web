@@ -12,7 +12,7 @@ const carbonScoreContent = [
     content: [
       "Carbon Score is a real-world representation of a product’s emissions from cradle-to-shelf, which is audited continuously. Carbon Score utilizes verifiable data and a bottom-up approach to accurately calculate emissions at the product level.",
       "This approach allows input data with higher granularity to calculate Carbon Score®, enabling ecosystem players to identify key sources of emissions in their supply chain processes for a given product.",
-      "Aligning with ISSB and its resultant frameworks and regulations, CarbonCompete® proposes a new methodology, encapsulating the essence of these frameworks, providing a comprehensive and versatile carbon accounting methodology which allows inter-operability across industries and processes, which aligns with PACT framework.",
+      "Aligning with ISSB and its resultant frameworks and regulations, ClimateQuant® proposes a new methodology, encapsulating the essence of these frameworks, providing a comprehensive and versatile carbon accounting methodology which allows inter-operability across industries and processes, which aligns with PACT framework.",
       "A metric that enables ecosystem players to display a product’s true environmental footprint. Aligned with SBTI and ISSB guidelines, the Carbon Score provides comprehensive insights on a product’s real environmental footprint, allowing ecosystem players to optimize their product environmental footprint and leverage a product’s Carbon Score to gain an edge over other market players.",
     ],
   },

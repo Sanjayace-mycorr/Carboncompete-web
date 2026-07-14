@@ -6,7 +6,7 @@ export default function OurMission() {
   const defaultContent = {
     title: "Our Mission",
     content:
-      "CarbonCompete has developed an innovative software platform, Carbon Intel, to propose an integrated solution for ecosystem players, equipped with various features which allow monitoring, reporting and verification while introducing novelty around each of these capabilities. Our solution tackles current supply chain sustainability challenges by allowing ecosystem players to design, track and reduce supply chain emissions using our Carbon Canvas.",
+      "ClimateQuant has developed an innovative software platform, Carbon Intel, to propose an integrated solution for ecosystem players, equipped with various features which allow monitoring, reporting and verification while introducing novelty around each of these capabilities. Our solution tackles current supply chain sustainability challenges by allowing ecosystem players to design, track and reduce supply chain emissions using our Carbon Canvas.",
   };
 
   const [leftCardContent, setLeftCardContent] = useState(defaultContent);
